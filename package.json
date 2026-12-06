@@ -1,0 +1,14 @@
+{
+  "name": "dynamic-resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A database-driven personal resume website based on the Jackson Colorlib template.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
